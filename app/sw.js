@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kpt-assistant-v1.0.2';
+const CACHE_NAME = 'kpt-assistant-v2.0.0';
 const ASSETS = [
   './',
   './index.html',
